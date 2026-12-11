@@ -8,6 +8,7 @@ Final year Computer Science & Software Engineer at Maynooth University, mainly s
  
 #### My Main Interests:
 - Graphics Programming/Game Engine development
+- VR Technology
 - AI & Machine Learning
 - Robotics + Electronics
 - Quant Finance/Trading
