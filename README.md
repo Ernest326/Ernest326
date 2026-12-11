@@ -19,7 +19,7 @@ Final year Computer Science & Software Engineer BSc. at Maynooth University, hob
 
  
 ## Outside of coding
-I enjoy music, chess, exercising/working out, muay thai, 3D modelling, learning languages and psychology
+I enjoy music, chess, exercising/working out, muay thai, art, 3D modelling, learning languages, gaming and psychology
  
 ## Contact
 🌐 [ernestooo.dev](https://ernestooo.dev) · 💼[LinkedIn](https://www.linkedin.com/in/ernest-warzuchowski-63b85b306)
