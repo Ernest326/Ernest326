@@ -1,6 +1,6 @@
 ## Hi, I'm Ernest! 👋
  
-Final year Computer Science & Software Engineer at Maynooth University, mainly specialising in C++, AI and backend work
+Final year Computer Science & Software Engineer BSc. at Maynooth University, mainly specialising in C++, AI and backend work
 - 💼 Ex. Software Engineer Intern at **Mastercard**, Java Spring Boot backend + SQL stored procs
 - 🚀 Co-founder & director of **Proptech Deliverables**
 - 📝 Currently working on a Robotics final year project involving ROS2, Semantic Mapping/Navigation via. YoloWorld, SAM + CLIP transformer
@@ -15,7 +15,7 @@ Final year Computer Science & Software Engineer at Maynooth University, mainly s
 - System Design
 
 ## Technical
-<img src="https://skillicons.dev/icons?i=cpp,python,ts,js,react,java,c,cs,html,css,lua,aws,docker,linux,git,arduino,blender,unity,unreal" height="64"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,ts,js,react,java,c,cs,html,css,lua,aws,docker,linux,git,arduino,blender,unity,unreal"/>
 
  
 ## Outside of coding
